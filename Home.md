@@ -1,0 +1,2 @@
+Tic-tac-toe (American English), noughts and crosses (British English), or Xs and Os is a paper-and-pencil game for two players, X and O, who take turns marking the spaces in a different size grid. The player who succeeds in placing five of their marks in a horizontal, vertical, or diagonal row wins the game.
+The game can be generalized to an m,k-game in which two players alternate placing stones of their own color on an m×m board, with the goal of getting k of their own color in a row. 
